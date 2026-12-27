@@ -1,0 +1,21 @@
+# Données
+data/
+*.csv
+*.xlsx
+*.parquet
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Confidentialité
+.env
+
+# Tests
+.pytest_cache/
